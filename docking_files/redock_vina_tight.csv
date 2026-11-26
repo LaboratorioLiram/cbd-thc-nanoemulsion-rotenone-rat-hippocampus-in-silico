@@ -1,0 +1,12 @@
+gene,pdb,ref,variant,n_seeds,rmsd_top_mean,rmsd_top_sd,rmsd_top_best,score_mean,passes
+Trpv2,6U88,P0T,vina_tight,5,3.0,0.01,2.98,-8.88,False
+Cyp3a4,9PLJ,TCI,vina_tight,5,8.1,0.12,7.92,-9.42,False
+Pparg,2PRG,BRL,vina_tight,5,6.24,0.89,5.15,-8.82,False
+Gstp1,3DGQ,EAA,vina_tight,5,7.77,0.02,7.73,-6.64,False
+Trpv2-8SLX,8SLX,P0T,vina_tight,5,1.82,0.09,1.73,-8.97,True
+Trpv2-6U8A,6U8A,P0T,vina_tight,5,2.98,0.06,2.95,-8.09,False
+Pparg-1ZGY,1ZGY,BRL,vina_tight,5,6.88,4.16,1.77,-8.15,False
+Pparg-7AWC,7AWC,BRL,vina_tight,5,1.88,0.02,1.86,-8.32,True
+Gstp1-5J41,5J41,3LF,vina_tight,5,6.41,0.01,6.39,-5.47,False
+Gstp1-3GUS,3GUS,N11,vina_tight,5,4.89,0.2,4.53,-5.42,False
+Trpv2-7T37,7T37,P0T,vina_tight,5,2.14,0.01,2.13,-8.66,False

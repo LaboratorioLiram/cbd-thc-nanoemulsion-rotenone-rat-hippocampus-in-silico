@@ -1,0 +1,14 @@
+metric,value
+STRING query date,2026-11-07
+species / min. combined score,Rattus norvegicus (10116) / 0.400
+input symbols not found,none
+nodes,33
+edges,75
+density,0.142
+mean degree,4.55
+connected components,6
+largest component (nodes),26
+isolated nodes,"Alox5, Dhodh, Gaa, Polb"
+top degree,"Htr1a (14), Grin2b (12), Chrna4 (9), Htr2a (9), Htr2c (9), Chrnb2 (8)"
+expected edges (same-size random set),6
+PPI enrichment p-value,5.48e-53

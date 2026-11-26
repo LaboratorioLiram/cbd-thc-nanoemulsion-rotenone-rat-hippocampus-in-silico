@@ -1,0 +1,22 @@
+gene,pdb,ref,ref_name,rmsd_vina_mean_A,rmsd_vina_sd_A,rmsd_vinardo_mean_A,rmsd_vinardo_sd_A,rmsd_vina_fitted_box_mean_A,rmsd_vina_fitted_box_sd_A,validated_with_code,validated_with
+Trpv2,6U88,P0T,Cannabidiol,3.1,0.07,3.12,0.04,3.0,0.01,D,none
+Enpp2,7P4J,TCI,Tetrahydrocannabinol,1.56,0.02,7.78,0.01,,,B,Vina
+Cyp3a4,9PLJ,TCI,Tetrahydrocannabinol,8.07,0.11,7.84,0.01,8.1,0.12,D,none
+Cnr1,5XRA,8D3,AM11542,0.76,0.02,0.76,0.01,,,A,Vina and Vinardo
+Cnr2,5ZTY,9JU,AM10257,0.58,0.02,0.56,0.01,,,A,Vina and Vinardo
+Cnr2-6KPF,6KPF,E3R,AM12033,1.03,0.03,1.01,0.01,,,A,Vina and Vinardo
+Htr1a,8FYX,YLX,Buspirone,1.15,0.02,8.59,0.51,,,B,Vina
+Maob,2V5Z,SAG,Safinamide analogue,1.39,0.0,9.53,0.0,,,B,Vina
+Pparg,2PRG,BRL,Rosiglitazone,5.97,0.85,7.43,4.06,6.24,0.89,D,none
+Gstp1,3DGQ,EAA,Ethacrynic acid,7.77,0.02,7.16,0.02,7.77,0.02,D,none
+ComplexI,7W1Z,970,Rotenone,0.47,0.01,0.41,0.0,,,A,Vina and Vinardo
+Trpv2-8SLX,8SLX,P0T,Cannabidiol,2.27,0.15,3.54,4.4,1.82,0.09,D,none
+Trpv2-6U8A,6U8A,P0T,Cannabidiol,3.0,0.05,3.01,0.04,2.98,0.06,D,none
+Cyp3a4-3UA1,3UA1,08Y,Bromoergocryptine,1.62,0.01,1.44,0.0,,,A,Vina and Vinardo
+Pparg-1ZGY,1ZGY,BRL,Rosiglitazone,7.61,1.33,1.95,0.24,6.88,4.16,C,Vinardo
+Pparg-7AWC,7AWC,BRL,Rosiglitazone,4.86,2.43,1.94,0.11,1.88,0.02,C,Vinardo
+Gstp1-5J41,5J41,3LF,"3-(3,4,5-trimethoxyphenyl)propanoic acid",6.34,0.07,6.24,5.2,6.41,0.01,D,none
+Gstp1-3GUS,3GUS,N11,NBDHEX analogue,4.54,0.21,13.42,4.61,4.89,0.2,D,none
+Trpv2-8SLY,8SLY,P0T,Cannabidiol,1.24,0.72,0.7,0.02,,,A,Vina and Vinardo
+Trpv2-7T37,7T37,P0T,Cannabidiol,2.13,0.0,2.22,0.03,2.14,0.01,D,none
+Nr3c1,3MNE,DEX,Dexamethasone,0.28,0.01,0.28,0.0,,,A,Vina and Vinardo

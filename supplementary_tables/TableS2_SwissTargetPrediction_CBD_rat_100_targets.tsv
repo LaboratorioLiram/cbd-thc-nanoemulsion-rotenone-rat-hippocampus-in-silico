@@ -1,0 +1,101 @@
+Rank	Gene	UniProt	ChEMBL	Class	Probability	KnownActives_3D_2D	Target
+1	Trpv2	Q9WUD2	CHEMBL2863	Voltage-gated ion channel	1.0	28/8	Transient receptor potential cation channel subfamily V member 2
+2	Trpv4	Q9ERZ8	CHEMBL2775	Voltage-gated ion channel	1.0	7/6	Transient receptor potential cation channel subfamily V member 4
+3	Trpm8	Q8R455	CHEMBL5011	Voltage-gated ion channel	1.0	47/12	Transient receptor potential cation channel subfamily M member 8
+4	Trpa1	Q6RI86	CHEMBL5160	Voltage-gated ion channel	1.0	53/37	Transient receptor potential cation channel subfamily A member 1
+5	Trpv3	Q4QYD9	CHEMBL3879847	Unclassified protein	1.0	3/3	Heat sensitive channel TRPV3
+6	Cnr1	P20272	CHEMBL3571	Family A G protein-coupled receptor	1.0	333/314	Cannabinoid receptor 1
+7	Cnr2	Q9QZN9	CHEMBL2470	Family A G protein-coupled receptor	0.23017333801822676	2/4	Cannabinoid receptor 2
+8	Polb	P06766	CHEMBL4343	Enzyme	0.15168608750788642	8/4	DNA polymerase beta
+9	Htr1a	P19327	CHEMBL273	Family A G protein-coupled receptor	0.0589952882211358	682/205	5-hydroxytryptamine receptor 1A
+10	Dhodh	Q63707	CHEMBL2383	Oxidoreductase	0.024448548418286205	2/1	Dihydroorotate dehydrogenase (quinone), mitochondrial
+11	Maoa	P21396	CHEMBL3358	Oxidoreductase	0.021626476103903208	45/5	Amine oxidase [flavin-containing] A
+12	Alox5	P12527	CHEMBL312	Oxidoreductase	0.017018614208129394	480/89	Polyunsaturated fatty acid 5-lipoxygenase
+13	Maob	P19643	CHEMBL2993	Oxidoreductase	0.016597378058240197	49/6	Amine oxidase [flavin-containing] B
+14	Ar	P15207	CHEMBL3072	Nuclear receptor	0.011584387105026012	48/13	Androgen receptor
+15	Adora1	P25099	CHEMBL318	Family A G protein-coupled receptor	0.008777751778795586	108/9	Adenosine receptor A1
+16	Htr2a	P14842	CHEMBL322	Family A G protein-coupled receptor	0.008051978193733288	104/65	5-hydroxytryptamine receptor 2A
+17	Adra1a	P43140	CHEMBL319	Family A G protein-coupled receptor	0.008046818395913672	46/5	Alpha-1A adrenergic receptor
+18	Htr2c	P08909	CHEMBL324	Family A G protein-coupled receptor	0.007849795367263672	26/41	5-hydroxytryptamine receptor 2C
+19	Adora2a	P30543	CHEMBL302	Family A G protein-coupled receptor	0.007141326309919085	60/5	Adenosine receptor A2a
+20	Adra2a	P22909	CHEMBL327	Family A G protein-coupled receptor	0.0067914415907119	6/4	Alpha-2A adrenergic receptor
+21	Esr2	Q62986	CHEMBL3021	Nuclear receptor	0.005753070801047056	38/8	Estrogen receptor beta
+22	Esr1	P06211	CHEMBL2724	Nuclear receptor	0.005753070801047056	43/8	Estrogen receptor
+23	Oprm1	P33535	CHEMBL270	Family A G protein-coupled receptor	0.005310280759409893	1263/149	Mu-type opioid receptor
+24	Gaa	Q6P7A9	CHEMBL3513	Hydrolase	0.004098341691485715	12/1	Acidic alpha-glucosidase
+25	Pde5a	O54735	CHEMBL4567	Phosphodiesterase	0.0038116420915958703	10/3	cGMP-specific 3',5'-cyclic phosphodiesterase
+26	Drd2	P61169	CHEMBL339	Family A G protein-coupled receptor	0.0035340274786661444	884/223	D(2) dopamine receptor
+27	Trpv3	E9PU00	CHEMBL4295541	Voltage-gated ion channel	0.0033348114654439915	4/2	Transient receptor potential cation channel, subfamily V, member 3
+28	Dusp6	Q64346	CHEMBL5511	Phosphatase	0.003246471395085391	2/2	Dual specificity protein phosphatase 6
+29	Chrna7	Q05941	CHEMBL4980	Ligand-gated ion channel	0.003094426079884663	54/2	Neuronal acetylcholine receptor subunit alpha-7
+30	N/A	P09483&P12390	CHEMBL1907596	Ligand-gated ion channel	0.003094426079884663	55/2	Neuronal acetylcholine receptor; alpha4/beta2
+31	Akr1b1	P07943	CHEMBL2622	Oxidoreductase	0.002685508186164379	151/31	Aldo-keto reductase family 1 member B1
+32	Oprk1	P34975	CHEMBL3614	Family A G protein-coupled receptor	0.002460498481858957	126/14	Kappa-type opioid receptor
+33	Txnrd1	O89049	CHEMBL6035	Oxidoreductase	0.002448548921854969	0/1	Thioredoxin reductase 1, cytoplasmic
+34	Ache	P37136	CHEMBL3199	Hydrolase	0.0023539947652494644	92/43	Acetylcholinesterase
+35	Drd1	P18901	CHEMBL265	Family A G protein-coupled receptor	0.002244410421045237	313/27	D(1A) dopamine receptor
+36	Fdft1	Q02769	CHEMBL3815	Transferase	0.0021529540713540736	73/4	Squalene synthase
+37	Camk2a	P11275	CHEMBL2359	Kinase	0.0021332836416198806	35/38	Calcium/calmodulin-dependent protein kinase type II subunit alpha
+38	Cyp24a1	Q09128	CHEMBL3748	Cytochrome P450	0.002050697480284437	4/2	1,25-dihydroxyvitamin D(3) 24-hydroxylase, mitochondrial
+39	N/A	P04757&P12392	CHEMBL1907593	Ligand-gated ion channel	0.0020417265544675307	4/27	Neuronal acetylcholine receptor; alpha3/beta4
+40	Nr3c1	P06536	CHEMBL3368	Nuclear receptor	0.002002852971251771	3/5	Glucocorticoid receptor
+41	Adra1d	P23944	CHEMBL326	Family A G protein-coupled receptor	0.0019403976992581763	21/1	Alpha-1D adrenergic receptor
+42	Slc18a2	Q01827	CHEMBL4828	Electrochemical transporter	0.0019240840486231129	9/52	Synaptic vesicular amine transporter
+43	Hmgcr	P51639	CHEMBL3247	Oxidoreductase	0.0018844123974205058	82/2	3-hydroxy-3-methylglutaryl-coenzyme A reductase
+44	Si	P23739	CHEMBL3114	Hydrolase	0.0018490612773230481	31/1	Sucrase-isomaltase, intestinal
+45	Sigmar1	Q9R0C9	CHEMBL3602	Membrane receptor	0.0018486334278781315	127/90	Sigma non-opioid intracellular receptor 1
+46	Vkorc1	Q6TEK4	CHEMBL4105870	Oxidoreductase	0.0017619144099061909	12/1	Vitamin K epoxide reductase complex subunit 1
+47	Pla2g2a	P14423	CHEMBL3686	Hydrolase	0.001758615301708431	3/2	Phospholipase A2, membrane associated
+48	Faah	P97612	CHEMBL3229	Hydrolase	0.0017342902771694077	66/24	Fatty-acid amide hydrolase 1
+49	Slc6a2	Q9WTR4	CHEMBL304	Electrochemical transporter	0.0016835434644133025	29/3	Norepinephrine transporter
+50	Slc6a3	P23977	CHEMBL338	Electrochemical transporter	0.0016835434644133025	87/44	Sodium-dependent dopamine transporter
+51	N/A	P67874&P19139	CHEMBL3988629	Kinase	0.0015125375618591026	4/1	Casein kinase 2
+52	Grm2	P31421	CHEMBL2851	Family C G protein-coupled receptor	0.0013718432506570613	86/6	Metabotropic glutamate receptor 2
+53	Grin1	P35439	CHEMBL330	Ligand-gated ion channel	0.0013399138764826942	51/0	Glutamate receptor ionotropic, NMDA 1
+54	Drd3	P19020	CHEMBL3138	Family A G protein-coupled receptor	0.001315956179599397	93/39	D(3) dopamine receptor
+55	Chrm2	P10980	CHEMBL309	Family A G protein-coupled receptor	0.0012793101635242073	14/6	Muscarinic acetylcholine receptor M2
+56	Tmem97	Q5U3Y7	CHEMBL4105864	Unclassified protein	0.001226499845722984	28/18	Sigma intracellular receptor 2
+57	Htr1b	P28564	CHEMBL3459	Family A G protein-coupled receptor	0.0011841388801744532	23/10	5-hydroxytryptamine receptor 1B
+58	Comt	P22734	CHEMBL2372	Transferase	0.0011453076138564734	80/2	Catechol O-methyltransferase
+59	Grin2c	Q00961	CHEMBL401	Ligand-gated ion channel	0.0010801929625089241	7/11	Glutamate receptor ionotropic, NMDA 2C
+60	Agtr2	P35351	CHEMBL257	Family A G protein-coupled receptor	0.001070409489975876	3/0	Type-2 angiotensin II receptor
+61	Dyrk1a	Q63470	CHEMBL5508	Kinase	0.0010525298348013639	73/0	Dual specificity tyrosine-phosphorylation-regulated kinase 1A
+62	Grm3	P31422	CHEMBL3067	Family C G protein-coupled receptor	0.001043439475922676	56/3	Metabotropic glutamate receptor 3
+63	Cyp19a1	P22443	CHEMBL3859	Cytochrome P450	0.0009726160712581406	1/1	Aromatase
+64	Oprd1	P33533	CHEMBL269	Family A G protein-coupled receptor	0.0009680394840275111	953/43	Delta-type opioid receptor
+65	Gabra3	P20236	CHEMBL328	Ligand-gated ion channel	0.000935453380172622	3/0	Gamma-aminobutyric acid receptor subunit alpha-3
+66	N/A	P18508&P62813&P63138	CHEMBL2095167	Ligand-gated ion channel	0.000935453380172622	5/0	GABA-A receptor; alpha-1/beta-2/gamma-2
+67	N/A	P18508&P23576&P63138	CHEMBL2111327	Ligand-gated ion channel	0.000935453380172622	3/0	GABA A receptor alpha-2/beta-2/gamma-2
+68	N/A	P35563&Q9JJ16	CHEMBL2094116	Ligand-gated ion channel	0.0009353722214374227	18/1	Serotonin 3 (5-HT3) receptor
+69	Thrb	P18113	CHEMBL3917	Nuclear receptor	0.0009044592478362156	43/0	Thyroid hormone receptor beta
+70	Htr7	P32305	CHEMBL3223	Family A G protein-coupled receptor	0.0008993162078783003	53/9	5-hydroxytryptamine receptor 7
+71	Htr5a	P35364	CHEMBL4655	Family A G protein-coupled receptor	0.0008987375099896428	8/10	5-hydroxytryptamine receptor 5A
+72	Smpd3	O35049	CHEMBL4523130	Hydrolase	0.0007904094158008418	1/0	Sphingomyelin phosphodiesterase 3
+73	Trpv1	O35433	CHEMBL5102	Voltage-gated ion channel	0.000782194637395093	127/1	Transient receptor potential cation channel subfamily V member 1
+74	Dhfr	Q920D2	CHEMBL2363	Oxidoreductase	0.0007642173111835962	12/0	Dihydrofolate reductase
+75	Mgll	Q8R431	CHEMBL3321	Hydrolase	0.000718312934379783	3/1	Monoglyceride lipase
+76	Ednra	P26684	CHEMBL4566	Family A G protein-coupled receptor	0.0007115915116479015	12/9	Endothelin-1 receptor
+77	N/A	P35439&Q00960	CHEMBL2096666	Ligand-gated ion channel	0.0007115598886779935	43/3	Glutamate NMDA receptor; Grin1/Grin2b
+78	Adra2b	P19328	CHEMBL266	Family A G protein-coupled receptor	0.0007104048537343935	4/0	Alpha-2B adrenergic receptor
+79	Agtr1b	P29089	CHEMBL263	Family A G protein-coupled receptor	0.0007064257906366024	2/0	Type-1 angiotensin II receptor B
+80	Pde10a	Q9QYJ6	CHEMBL6140	Phosphodiesterase	0.0007024689990829776	12/0	cAMP and cAMP-inhibited cGMP 3',5'-cyclic phosphodiesterase 10A
+81	Grm5	P31424	CHEMBL2564	Family C G protein-coupled receptor	0.0006907310123234811	12/0	Metabotropic glutamate receptor 5
+82	Slc6a4	P31652	CHEMBL313	Electrochemical transporter	0.0006889526749221102	103/4	Sodium-dependent serotonin transporter
+83	Gsk3b	P18266	CHEMBL3669	Kinase	0.0006716016490349624	3/0	Glycogen synthase kinase-3 beta
+84	Adrb1	P18090	CHEMBL3252	Family A G protein-coupled receptor	0.0006702576407543963	2/4	Beta-1 adrenergic receptor
+85	Abat	P50554	CHEMBL3148	Transferase	0.0006678397821050311	4/0	4-aminobutyrate aminotransferase, mitochondrial
+86	Nt5e	P21588	CHEMBL1075214	Phosphatase	0.0006603791029703888	33/0	5'-nucleotidase
+87	N/A	P18508&P19969&P63079	CHEMBL2111374	Ligand-gated ion channel	0.0006457066904701313	2/0	GABA A receptor alpha-5/beta-3/gamma-2
+88	Akr1a1	P51635	CHEMBL3871	Oxidoreductase	0.0006420897767252323	6/0	Aldo-keto reductase family 1 member A1
+89	Hrh3	Q9QYN8	CHEMBL4124	Family A G protein-coupled receptor	0.0006249796341005623	5/14	Histamine H3 receptor
+90	Adra1b	P15823	CHEMBL315	Family A G protein-coupled receptor	0.0005931650256266697	17/2	Alpha-1B adrenergic receptor
+91	N/A	Q6RY99	CHEMBL3558	Membrane receptor	0.000593125938667317	0/4	Gamma-hydroxybutyrate receptor
+92	Taok2	Q9JLS3	CHEMBL4523465	Transferase	0.0005902034695482768	7/0	Serine/threonine-protein kinase TAO2
+93	Soat1	O70536	CHEMBL285	Transferase	0.0005902034695482768	27/0	Sterol O-acyltransferase 1
+94	Slc6a5	P58295	CHEMBL3195	Electrochemical transporter	0.0005868972734552664	2/0	Sodium- and chloride-dependent glycine transporter 2
+95	Slc6a9	P28572	CHEMBL4556	Electrochemical transporter	0.0005868972734552664	2/0	Sodium- and chloride-dependent glycine transporter 1
+96	Prkab1	P80386	CHEMBL5054	Kinase	0.0005836095871643906	1/0	5'-AMP-activated protein kinase subunit beta-1
+97	Pparg	O88275	CHEMBL4797	Nuclear receptor	0.0005767358801948253	1/3	Peroxisome proliferator-activated receptor gamma
+98	Fbp1	P19112	CHEMBL4391	Phosphatase	0.000573856554922153	35/0	Fructose-1,6-bisphosphatase 1
+99	N/A	P35439&Q62645	CHEMBL3038506	Ligand-gated ion channel	0.0005642664191345298	17/0	Ionotropic glutamate receptor NMDA 1/2D
+100	N/A	P35439&Q00961	CHEMBL2096911	Ligand-gated ion channel	0.0005642664191345298	21/0	Glutamate NMDA receptor; Grin1/Grin2c

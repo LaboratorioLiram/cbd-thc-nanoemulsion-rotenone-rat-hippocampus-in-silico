@@ -1,0 +1,34 @@
+gene,uniprot,name,cls,cbd_rank,cbd_prob,thc_rank,thc_prob,compounds,pd_score,pd_rank,pd_assoc,reactome_cluster,string_name,degree
+Polb,P06766,DNA polymerase beta,Enzyme,8.0,0.15168608750788642,,,CBD,0.04507765487589309,2670,True,,Polb,0
+Dhodh,Q63707,"Dihydroorotate dehydrogenase (quinone), mitochondrial",Oxidoreductase,10.0,0.024448548418286205,,,CBD,0.03536673887191105,3019,True,,Dhodh,0
+Ar,P15207,Androgen receptor,Nuclear receptor,14.0,0.011584387105026012,,,CBD,0.042021730659106596,2793,True,10.0,Ar,2
+Adra1a,P43140,Alpha-1A adrenergic receptor,Family A G protein-coupled receptor,17.0,0.008046818395913672,,,CBD,0.3806751432125205,296,True,1.0,Adra1a,1
+Adora2a,P30543,Adenosine receptor A2a,Family A G protein-coupled receptor,19.0,0.007141326309919085,,,CBD,0.6099360952555087,29,True,1.0,Adora2a,5
+Adra2a,P22909,Alpha-2A adrenergic receptor,Family A G protein-coupled receptor,20.0,0.0067914415907119,,,CBD,0.36626782699101246,363,True,1.0,Adra2a,1
+Esr2,Q62986,Estrogen receptor beta,Nuclear receptor,21.0,0.005753070801047056,,,CBD,0.09199454110364502,1394,True,,Esr2,2
+Gaa,Q6P7A9,Acidic alpha-glucosidase,Hydrolase,24.0,0.004098341691485715,,,CBD,0.06726156639588797,1956,True,,Gaa,0
+Trpv2,Q9WUD2,Transient receptor potential cation channel subfamily V member 2,Voltage-gated ion channel,1.0,1.0,3.0,0.7932853498153634,CBD+THC,0.04420606238526167,2703,True,3.0,Trpv2,4
+Trpv4,Q9ERZ8,Transient receptor potential cation channel subfamily V member 4,Voltage-gated ion channel,2.0,1.0,5.0,0.7905064906142105,CBD+THC,0.10461729875116331,1248,True,3.0,Trpv4,2
+Trpm8,Q8R455,Transient receptor potential cation channel subfamily M member 8,Voltage-gated ion channel,3.0,1.0,7.0,0.5384883542817958,CBD+THC,0.07765844261694452,1688,True,3.0,Trpm8,5
+Trpa1,Q6RI86,Transient receptor potential cation channel subfamily A member 1,Voltage-gated ion channel,4.0,1.0,4.0,0.7932853498153634,CBD+THC,0.07822452859367043,1669,True,3.0,Trpa1,7
+Trpv3,E9PU00; Q4QYD9,Heat sensitive channel TRPV3,Unclassified protein,5.0,1.0,6.0,0.7886387186866326,CBD+THC,0.12317239286925366,1140,True,3.0,Trpv3,2
+Cnr1,P20272,Cannabinoid receptor 1,Family A G protein-coupled receptor,6.0,1.0,1.0,1.0,CBD+THC,0.30945034277227734,587,True,1.0,Cnr1,6
+Cnr2,Q9QZN9,Cannabinoid receptor 2,Family A G protein-coupled receptor,7.0,0.23017333801822676,8.0,0.365466622199097,CBD+THC,0.0347221859153272,3039,True,1.0,Cnr2,5
+Htr1a,P19327,5-hydroxytryptamine receptor 1A,Family A G protein-coupled receptor,9.0,0.0589952882211358,2.0,0.9940491236017651,CBD+THC,0.4115422989839031,256,True,1.0,Htr1a,14
+Maoa,P21396,Amine oxidase [flavin-containing] A,Oxidoreductase,11.0,0.021626476103903208,15.0,0.015231124610371767,CBD+THC,0.08972072020876956,1431,True,9.0,Maoa,7
+Alox5,P12527,Polyunsaturated fatty acid 5-lipoxygenase,Oxidoreductase,12.0,0.017018614208129394,9.0,0.2686332790166246,CBD+THC,0.007856138190717926,5228,True,,Alox5,0
+Maob,P19643,Amine oxidase [flavin-containing] B,Oxidoreductase,13.0,0.016597378058240197,14.0,0.01673277500347762,CBD+THC,0.6284120798455826,23,True,9.0,Maob,7
+Adora1,P25099,Adenosine receptor A1,Family A G protein-coupled receptor,15.0,0.008777751778795586,22.0,0.008513025014854974,CBD+THC,0.317458199530464,524,True,1.0,Adora1,3
+Htr2a,P14842,5-hydroxytryptamine receptor 2A,Family A G protein-coupled receptor,16.0,0.008051978193733288,16.0,0.012972180791744106,CBD+THC,0.5621827338830061,47,True,1.0,Htr2a,9
+Htr2c,P08909,5-hydroxytryptamine receptor 2C,Family A G protein-coupled receptor,18.0,0.007849795367263672,17.0,0.012972180791744106,CBD+THC,0.5507324304280976,53,True,1.0,Htr2c,9
+Esr1,P06211,Estrogen receptor,Nuclear receptor,22.0,0.005753070801047056,18.0,0.011846274607491004,CBD+THC,0.08210703906325251,1573,True,10.0,Esr1,4
+Oprm1,P33535,Mu-type opioid receptor,Family A G protein-coupled receptor,23.0,0.005310280759409893,13.0,0.01970613726739382,CBD+THC,0.07838614777187795,1661,True,1.0,Oprm1,4
+Pde5a,O54735,"cGMP-specific 3',5'-cyclic phosphodiesterase",Phosphodiesterase,25.0,0.0038116420915958703,24.0,0.007646512019221685,CBD+THC,0.2461003562607581,830,True,,Pde5a,1
+Chrm2,P10980,Muscarinic acetylcholine receptor M2,Family A G protein-coupled receptor,,,25.0,0.007446393706105785,THC,0.5449425473079156,58,True,1.0,Chrm2,4
+Chrna4,P09483,Neuronal acetylcholine receptor; alpha4/beta2,Ligand-gated ion channel,,,12.0,0.04766375455267999,THC,0.12488959342792497,1134,True,5.0,Chrna4,9
+Chrna7,Q05941,Neuronal acetylcholine receptor subunit alpha-7,Ligand-gated ion channel,,,11.0,0.04766375455267999,THC,0.2455184813448073,836,True,5.0,Chrna7,4
+Chrnb2,P12390,Neuronal acetylcholine receptor; alpha4/beta2,Ligand-gated ion channel,,,12.0,0.04766375455267999,THC,0.12963025542068254,1121,True,5.0,Chrnb2,8
+Ednra,P26684,Endothelin-1 receptor,Family A G protein-coupled receptor,,,19.0,0.010584535353263624,THC,0.0014783194187388072,8890,True,1.0,Ednra,2
+Grin2b,Q00960,"Glutamate receptor ionotropic, NMDA 2B",Ligand-gated ion channel,,,21.0,0.00901691120694936,THC,0.6307514409074565,19,True,5.0,Grin2b,12
+Grm2,P31421,Metabotropic glutamate receptor 2,Family C G protein-coupled receptor,,,20.0,0.010402003830840114,THC,0.08302668056977519,1550,True,4.0,Grm2,5
+Grm3,P31422,Metabotropic glutamate receptor 3,Family C G protein-coupled receptor,,,23.0,0.008469213739874767,THC,0.04574394733184532,2649,True,4.0,Grm3,6

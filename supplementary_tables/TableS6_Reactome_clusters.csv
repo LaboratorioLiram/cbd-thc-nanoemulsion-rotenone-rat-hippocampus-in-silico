@@ -1,0 +1,13 @@
+cluster,n_pathways,representative,rep_id,rep_fdr,rep_found,rep_size,genes,pathways
+1,1,Class A/1 (Rhodopsin-like receptors),R-HSA-373076,1.6943733083252255e-09,12,415,"P08909, P10980, P14842, P19327, P20272, P22909, P25099, P26684, P30543, P33535, P43140, Q9QZN9",Class A/1 (Rhodopsin-like receptors)
+2,1,Amine ligand-binding receptors,R-HSA-375280,4.5054888264672854e-08,6,52,"P08909, P10980, P14842, P19327, P22909, P43140",Amine ligand-binding receptors
+3,3,TRP channels,R-HSA-3295583,1.7934024221233358e-07,5,32,"E9PU00, Q6RI86, Q8R455, Q9ERZ8, Q9WUD2",TRP channels; Stimuli-sensing channels; Ion channel transport
+4,1,G alpha (i) signalling events,R-HSA-418594,4.203532613733518e-05,8,427,"P10980, P20272, P22909, P25099, P31421, P31422, P33535, Q9QZN9",G alpha (i) signalling events
+5,9,Highly calcium permeable postsynaptic nicotinic acetylcholine receptors,R-HSA-629594,4.490419003300161e-05,3,13,"P09483, P12390, P21396, Q00960, Q05941",Highly calcium permeable postsynaptic nicotinic acetylcholine receptors; Acetylcholine binding and downstream events; Postsynaptic nicotinic acetylcholine receptors; Highly sodium permeable postsynaptic acetylcholine nicotinic receptors; Highly calcium permeable nicotinic acetylcholine receptors; Presynaptic nicotinic acetylcholine receptors; Transmission across Chemical Synapses; Neurotransmitter receptors and postsynaptic signal transmission; Neuronal System
+6,1,Serotonin receptors,R-HSA-390666,4.490419003300161e-05,3,13,"P08909, P14842, P19327",Serotonin receptors
+7,2,Adenosine P1 receptors,R-HSA-417973,0.0005260358463676784,2,5,"P25099, P30543",Adenosine P1 receptors; Nucleotide-like (purinergic) receptors
+8,1,Adrenoceptors,R-HSA-390696,0.0017682607976189368,2,11,"P22909, P43140",Adrenoceptors
+9,2,Biogenic amines are oxidatively deaminated to aldehydes by MAOA and MAOB,R-HSA-141333,0.002803645361102669,2,15,"P19643, P21396",Biogenic amines are oxidatively deaminated to aldehydes by MAOA and MAOB; Amine Oxidase reactions
+10,1,SUMOylation of intracellular receptors,R-HSA-4090294,0.0130545387543326,2,40,"P06211, P15207",SUMOylation of intracellular receptors
+11,1,G alpha (q) signalling events,R-HSA-416476,0.0130545387543326,4,283,"P08909, P14842, P26684, P43140",G alpha (q) signalling events
+12,1,Surfactant metabolism,R-HSA-5683826,0.02140311019471497,2,52,"P22909, P30543",Surfactant metabolism
