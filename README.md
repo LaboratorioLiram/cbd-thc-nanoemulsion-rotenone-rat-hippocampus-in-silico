@@ -35,3 +35,7 @@ Steps can be resumed with `--from <step>` and stopped with `--until <step>`. Scr
 - Exhaustiveness 32, 20 modes, five seeds.
 - Redocking validation criterion: heavy-atom RMSD of 2 Å or less.
 - Scoring functions: Vina and Vinardo.
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). Structures, tables and other data files derive from public sources (RCSB PDB, UniProt, ChEMBL, STRING, Reactome, CTD) and remain subject to the terms of those resources.
